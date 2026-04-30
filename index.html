@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script>if(!window.location.pathname.endsWith('/') && !window.location.pathname.endsWith('.html')) { window.location.replace(window.location.pathname + '/'); }</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dead Stars Speaking | Messages from the Past</title>
+    <meta name="description" content="Every star you see is a message from the past. Some senders no longer exist. Receive their stories.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="app">
+        <!-- Night Sky Canvas -->
+        <div id="sky-container">
+            <canvas id="sky-canvas"></canvas>
+            <div id="star-label" class="hidden"></div>
+        </div>
+
+        <!-- UI Overlays -->
+        <div class="ui-top">
+            <h1>Dead Stars Speaking</h1>
+            <p id="sky-info">Showing the sky above you...</p>
+        </div>
+
+        <div class="ui-bottom">
+            <div class="controls">
+                <button id="toggle-ghosts">Show Dead Stars Only</button>
+                <button id="view-blackholes">Black Hole Observation</button>
+            </div>
+        </div>
+
+        <!-- Signal Receiver -->
+        <div id="receiver" class="hidden">
+            <div class="receiver-panel">
+                <div class="signal-anim">
+                    <div class="ring"></div>
+                    <div class="ring"></div>
+                    <div class="ring"></div>
+                </div>
+                <div class="status">RECEIVING SIGNAL...</div>
+                <div class="progress-bar"><div id="signal-progress"></div></div>
+                <div id="story-content" class="hidden">
+                    <h2 id="star-name"></h2>
+                    <p id="star-story"></p>
+                    <div id="spectrum-analysis">
+                        <div class="spectrum-bar"></div>
+                    </div>
+                    <button id="close-receiver">Back to Sky</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Black Hole View -->
+        <div id="blackhole-overlay" class="hidden">
+            <div class="bh-container">
+                <button id="close-bh">Exit Event Horizon</button>
+                <div class="bh-visual">
+                    <div class="accretion-disk"></div>
+                    <div class="singularity"></div>
+                </div>
+                <div class="bh-data">
+                    <h2 id="bh-name">Gargantua-X1</h2>
+                    <p id="bh-desc">Mass: 40 billion Suns</p>
+                    <div class="hawking-counter">
+                        <span>Hawking Evaporation:</span>
+                        <div id="hawking-time">10^100 years</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
